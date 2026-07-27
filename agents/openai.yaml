@@ -1,0 +1,4 @@
+interface:
+  display_name: "MD2DOCX with Pandoc"
+  short_description: "Convert Markdown to Word using Pandoc templates with preflight cleanup."
+  default_prompt: "Use $md2docx-with-pandoc to convert this Markdown file to a formatted Word .docx using my reference template. Confirm inputs first and deliver only the final docx."
